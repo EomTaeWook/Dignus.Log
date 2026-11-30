@@ -10,6 +10,16 @@
 
 ## 설치
 
+- [Dignus.Log 3.0.0](https://www.nuget.org/packages/Dignus.Log/3.0.0) · [패키지 다운로드](https://www.nuget.org/api/v2/package/Dignus.Log/3.0.0)
+
+대상 프로젝트의 디렉터리에서 다음 명령을 실행합니다.
+
+```sh
+dotnet add package Dignus.Log --version 3.0.0
+```
+
+또는 프로젝트 파일의 `ItemGroup`에 같은 `PackageReference`를 추가합니다.
+
 ```xml
 <PackageReference Include="Dignus.Log" Version="3.0.0" />
 ```

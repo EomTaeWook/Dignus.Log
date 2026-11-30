@@ -10,6 +10,16 @@ Packages target netstandard2.1, net48, net481, net8.0, net9.0, and net10.0. Benc
 
 ## Installation
 
+- [Dignus.Log 3.0.0](https://www.nuget.org/packages/Dignus.Log/3.0.0) · [Download package](https://www.nuget.org/api/v2/package/Dignus.Log/3.0.0)
+
+Run the applicable command from your project directory.
+
+```sh
+dotnet add package Dignus.Log --version 3.0.0
+```
+
+Alternatively, add the matching `PackageReference` to an `ItemGroup` in your project file.
+
 ```xml
 <PackageReference Include="Dignus.Log" Version="3.0.0" />
 ```
